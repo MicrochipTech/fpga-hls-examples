@@ -169,7 +169,7 @@ to follow along.
 
 ## Generating the Libero Project
 
-efore starting the training, we need to first generate the Libero project. 
+Before starting the training, we need to first generate the Libero project. 
 
 
 If you are using Windows, you will first need to allow script execution, as Windows restricts script execution by default. To do this, right-click the PowerShell icon and select "Run as administrator" then run:
@@ -1155,7 +1155,7 @@ Figure 8: PolarFire® Video and Imaging Kit Peripherals</p>
     external Monitor.
 
 4.  Refer to
-    [AN5270 (Earrlier DG0849)](https://www.microchip.com/en-us/application-notes/an5270)
+    [AN5270 (Earlier DG0849)](https://www.microchip.com/en-us/application-notes/an5270)
     and the [Video Kit schematics](https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ApplicationNotes/ApplicationNotes/polarfire_4k_dual_camera_video_kit_dg0849_v5.pdf)
     for jumper settings. We use the default jumper settings shipped with
     the board.
@@ -2041,7 +2041,7 @@ format to write and read from the addresses that line up with addresses
 in the AXI target interface in the SmartHLS core. For burst mode, the
 processor will also write to and read from addresses corresponding to
 the DDR memory. Note, the pointers are cast as volatile to prevent the
-SoftConsole compiler from optimizating away these reads and writes. The
+SoftConsole compiler from optimizing away these reads and writes. The
 Mi-V then asserts the run signal and waits until the accelerator
 de-asserts it, signally the computing is done. The Mi-V then reads from
 the memory to issue read requests and get the results from the

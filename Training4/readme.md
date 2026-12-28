@@ -818,7 +818,7 @@ section of our user guide for a more detailed explanation.
 </tr>
 <tr>
 <td><strong>void</strong> <strong>MyTopFunc_write_MyScalarArg(<span class="underline">TYPE</span> val, void *virt_addr)</strong></td>
-<td>This function writes the value 'val' to the the scalar argument MyScalarArg. This essentially causes an AXI Memory Map write transaction into the SmartHLS module's on-chip storage. </td>
+<td>This function writes the value 'val' to the scalar argument MyScalarArg. This essentially causes an AXI Memory Map write transaction into the SmartHLS module's on-chip storage. </td>
 </tr>
 <tr>
 <td><strong>TYPE MyTopFunc_read_MyScalarArg(void *virt_addr)</strong></td>

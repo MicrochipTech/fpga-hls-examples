@@ -91,7 +91,7 @@ split_mult(ap_uint<D_W> ina, ap_uint<D_W> inb, bool &lower_bits_all_zero) {
     // accumulating results at the lower bits in order to consider the carries
     // and bits for rounding, and move the accumulator up the result. Once the
     // accumulator reaches the upper bits that we need to return, we store the
-    // result bits in ouput.
+    // result bits in output.
 
     // Because the two mult widths can be anything, there is no nice order to
     // perform the multiplication and additions in. We use template

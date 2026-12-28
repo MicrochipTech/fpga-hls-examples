@@ -1,7 +1,7 @@
 #include "digit_recognition.h"
 #include "test_images.h"
 
-// Top-level function of the classifer pipeline.
+// Top-level function of the classifier pipeline.
 void ClassifierPipeline(Tensor<28, 1> &classifier_input,
                         FIFO<ap_uint<4>> &classifier_output);
 
