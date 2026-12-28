@@ -1038,7 +1038,7 @@ Tcl script.</p>
 
 ![](.//media/image2.png) As shown in Figure 26, we can now instantiate
 the component in SmartDesign by right-clicking on the `sobel_filter_top`
-HDL+ component in the *Design Hiearchy* panel on the left and selecting
+HDL+ component in the *Design Hierarchy* panel on the left and selecting
 the *Instantiate in \<SmartDesign Name\>* (*Instantiate in system* in
 Figure 26 as we named our SmartDesign *system*). In the SmartDesign
 system we will now see the new `sobel_filter_top_0` IP component.

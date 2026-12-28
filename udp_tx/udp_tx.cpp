@@ -29,7 +29,7 @@ void udpTxReadFunction(hls::FIFO<AxiWord> &data_in,
     // Checksum is the 16-bit one's complement of the one's complement sum of a
     // pseudo header of information from
     //
-    //  1.  the pseduo IP header, contains the source  address, the destination
+    //  1.  the pseudo IP header, contains the source  address, the destination
     //      address, the protocol, and the UDP length. This information gives
     //      protection against misrouted datagrams.
     //
@@ -67,7 +67,7 @@ void udpTxReadFunction(hls::FIFO<AxiWord> &data_in,
     //               + data
     // Order doesn't seem to matter too much as long as they are all added
     // together, so this give us some flexibility in terms of when and what to
-    // feed into the module to calcualte checksum.
+    // feed into the module to calculate checksum.
 
     static enum State {
         IDLE = 0,
@@ -188,7 +188,7 @@ void udpTxWriteFunction(hls::FIFO<AxiWord> &data_in,
     //   |                    Options                    |    Padding    |
     //   +-----------------------------------------------+---------------+
     //
-    // In the current implementaiton, we don't have any option, so the IP header
+    // In the current implementation, we don't have any option, so the IP header
     // include only the first 5 rows (i.e. 20 bytes)
 
     static enum State { IDLE, IP1, IP2, IP3, FORWARD } udp_tx_w_state;

@@ -2,7 +2,7 @@
 
 The goal of this example is to demonstrate one way a design compiled using the SmartHLS IP Flow can
 be reused to be compiled using the SmartHLS SoC Flow. To do this, we will show how the Canny design in [Training 1](../Training1),
-which was originally compiled using the IP Flow, can be [modified slighty](canny.cpp) such that we can 
+which was originally compiled using the IP Flow, can be [modified slightly](canny.cpp) such that we can 
 compile it using the SoC Flow, and run it on the [Icicle Kit](https://www.microchip.com/en-us/development-tool/mpfs-icicle-kit-es) board.
 
 ## Prerequisites
@@ -100,5 +100,5 @@ have been omitted from this example. However, it is advisable to include error c
 
 ## References
 
-For a more comprehensive look at the AXI Initator interface, see [the SmartHLS User Guide](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=hls_axi4_initiator&redirect=true&version=latest).
+For a more comprehensive look at the AXI Initiator interface, see [the SmartHLS User Guide](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=hls_axi4_initiator&redirect=true&version=latest).
 

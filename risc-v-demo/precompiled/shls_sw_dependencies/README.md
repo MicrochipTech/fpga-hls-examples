@@ -73,7 +73,7 @@ scp -r ffmpeg4.4-riscv64 opencv4.5.4-riscv_64 root@<BOARD_IP>:/home/root/shls_sw
 
 Make sure to replace `<BOARD_IP>` with the IP of your PFSoC IcicleKit Board.
 
-Once the the FFmpeg and OpenCV libraries have been copied onto the board, make sure to update their references using Makefile Variables in Makefile.user in order for them to run properly on-board.
+Once the FFmpeg and OpenCV libraries have been copied onto the board, make sure to update their references using Makefile Variables in Makefile.user in order for them to run properly on-board.
 
 
 Alternatively, if you do not want to use the terminal, you can use external programs, such as FileZilla or WinSCP to copy the files to the board.

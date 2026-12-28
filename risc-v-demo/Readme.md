@@ -151,7 +151,7 @@ your operating system), which copies the libraries from `<SmartHLS INSTALLATION 
 
 If you are on Windows, depending on your computer's settings you may get this error:
 `\setup.ps1 cannot be loaded because running scripts is disabled on this system.`
-To fix it, open up a new powershell in adminstrator mode, run `Set-ExecutionPolicy Unrestricted`, and close the shell. 
+To fix it, open up a new powershell in administrator mode, run `Set-ExecutionPolicy Unrestricted`, and close the shell. 
 You can verify that the setting has been changed by running `Get-ExecutionPolicy` in your open shell and checking that it returns `Unrestricted`. 
 You may need to restart your shell for the changes to take effect.
 
@@ -248,7 +248,7 @@ now updated.
 ### Flashing the Board on Windows
 
 On Windows, you can either use a program like [Balena's Etcher](https://etcher.balena.io) 
-or use a shell that can run the the `zcat`, such as Cygwin, to program the flash memory.
+or use a shell that can run the `zcat`, such as Cygwin, to program the flash memory.
 
 <ins>Using Balena Etcher<ins>
 
@@ -307,7 +307,7 @@ now updated.
 As an additional reference about terminals and the image flashing process,
 you can check the [IcicleKit Setup Instructions](https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=hls_iciclekit&redirect=true&version=latest). 
 It includes instructions and additional screen captures for the PolarFire Icicle 
-kit but the the process is similar in the PolarFire SoC Video Kit, except they 
+kit but the process is similar in the PolarFire SoC Video Kit, except they 
 use different image files.
 
 ## Program the Pre-compiled Bitstream

@@ -17,7 +17,7 @@
 // +-----------------+------------------------------------+-------------+------------+--------+-------+
 // Other requirements are:
 //   1. RAM interfaces at the top level of the CNN and between layers.
-//   2. Registered output interface for prediciton.
+//   2. Registered output interface for prediction.
 //   3. Each layer runs continuously in parallel.
 //   4. Handshaking between layers to ensure valid data.
 // This implementation meets requirements.
@@ -37,14 +37,14 @@ extern volatile bool classifier_input_valid;
 extern FIFO<ap_uint<4>> classifier_output;
 
 //=========
-// Top-level function of the classifer pipeline.
+// Top-level function of the classifier pipeline.
 //
 void ClassifierPipeline();
 
 template <typename T> T ReLU(T v) { return (v > 0) ? v : T(0); }
 
 //=========
-// Classifer pipeline kernels.
+// Classifier pipeline kernels.
 //
 
 // Conv implements a generic convolution layer.
